@@ -36,13 +36,13 @@ NOTE: Please keep in mind that the procedure described below is used to install 
 
 ## Site preparation before the borehole extensometer installation procedure:
 
-* Using the drilling machine, make a hole of 102mm diameter with a depth of 0.5 m – 1 m more than the length of the deepest anchor.
+1. Using the drilling machine, make a hole of 102mm diameter with a depth of 0.5 m – 1 m more than the length of the deepest anchor.
 NOTE: In case you’re looking to mount the Mechanical borehole extensometer horizontally, it is advised to provide, if design allows, a downward slope of 5 degrees or more to the borehole. Doing so will promote grouting of the anchor, allowing the grout to readily flow in.
-* Where the hole commences, stretch the diameter of the hole to 125 mm up to a depth of 225 mm. This is done to make way for the wrapping outside of housing with rags or jute cloth strips covered in cement.
+1. Where the hole commences, stretch the diameter of the hole to 125 mm up to a depth of 225 mm. This is done to make way for the wrapping outside of housing with rags or jute cloth strips covered in cement.
 
-* Take the reference head assembly and insert it in the centre of the 125 mm borehole. Taking holes on the flange as a reference, drill four holes 18 mm diameter x 150 mm deep for fastening flange to the borehole. Once done, remove the reference head assembly from the borehole.
+1. Take the reference head assembly and insert it in the centre of the 125 mm borehole. Taking holes on the flange as a reference, drill four holes 18 mm diameter x 150 mm deep for fastening flange to the borehole. Once done, remove the reference head assembly from the borehole.
 
-* Clean the hole up to the bottom by pumping in freshwater.
+1. Clean the hole up to the bottom by pumping in freshwater.
 
 ## Borehole Extensometer Installation Procedure (Fibreglass rod assembly):
 
