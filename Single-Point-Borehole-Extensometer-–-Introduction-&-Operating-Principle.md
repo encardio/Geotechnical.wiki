@@ -46,4 +46,4 @@ One end of the PVC/nylon tube is tightly sealed to the anchor to prevent any lea
 
 Make sure that the reference head assembly is firmly sealed especially while installing in upwards to horizontally slanting holes to prevent the grout from leaking and entering the reference head assembly.
 
-Even while grouting, the stainless steel/fibreglass rod and reference button are free to move inside the outer tube casing.
+Even while grouting, the stainless steel/fibreglass rod and reference button are free to move inside the outer ...[[Continue Reading](https://www.encardio.com/blog/single-point-borehole-extensometer-introduction-operating-principle/)]
