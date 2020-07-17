@@ -49,4 +49,4 @@ The sensors are generally used in a string with two tilt sensors sharing a commo
 1. Blow air or brush the debris, making the hole clear. 
 1. With the help of epoxy grout in these holes, places the longer (148 mm) anchors (figure 2) of the mounting kits in such a way that the 50 mm length of anchors projects out of the surface after fixing.
 1. Let the grout settle for the required amount of time before handling it. 
-1. Measure & record the exact centre to centre distances between each anchor in the string.
+1. Measure & record the exact centre to centre distances between each anchor in the ...[[https://www.encardio.com/blog/tilt-sensor-operating-principle-and-installation-procedure/](Continue Reading)]
