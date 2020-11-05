@@ -26,7 +26,7 @@ The piezometers are available in different shapes and sizes, depending upon the 
 
 ## What is a standpipe piezometer?
 
-The most basic piezometers that are used to measure pore pressure are the standpipe piezometers, also known as the casagrande type piezometer. It consists of a filter tip and a riser pipe that is attached to each other and extended to the surface. The water seeping out from the soil or rocks flows through the filter and up to the riser pipe. The water level readings are then measured by a water level indicator.
+The most basic piezometers that are used to measure pore pressure are the [standpipe piezometers](https://www.encardio.com/product/model-epp-10-10sp/), also known as the casagrande type piezometer. It consists of a filter tip and a riser pipe that is attached to each other and extended to the surface. The water seeping out from the soil or rocks flows through the filter and up to the riser pipe. The water level readings are then measured by a water level indicator.
 
 The standpipe consists of a series of PVC standpipes, 50 mm o.d., 44.5 i.d., and 3 m length with an inbuilt socket for jointing. The intake point of the standpipe consists of a PVC slotted pipe, 1 m long, 50 mm o.d., covered with geotextile. The bottom end of the slotted pipe is plugged with a suitable PVC cap.
 
